@@ -1,5 +1,14 @@
 [
   {
+    "title": "Your web agency's patch speed is now your security. 33 Australian incidents in 18 days, and what to ask the people who run your site.",
+    "slug": "web-agency-patch-speed-questions-australian-cyber-incidents-2026",
+    "category": "Technology",
+    "readTime": "11 min read",
+    "date": "16 December 2026",
+    "author": "Peter Webb",
+    "image": "/images/articles/web-agency-patch-speed-questions-australian-cyber-incidents-2026/web-agency-patch-speed-questions-australian-cyber-incidents-2026-hero-lg.webp"
+  },
+  {
     "title": "The NSA wants first look at what AI finds in cryptography. Every source for that is anonymous. Australia has had a permit regime since 2016.",
     "slug": "nsa-clearances-ai-cryptography-research-australia-2026",
     "category": "Technology",
@@ -11,7 +20,7 @@
     "title": "Bitcoin fell 31% in three days after a warning that never names it. I traced the claims: a hint, an inference, a rumour, and one that was denied.",
     "slug": "bitcoin-ai-encryption-warning-claims-traced-2026",
     "category": "Technology",
-    "readTime": "5 min read",
+    "readTime": "11 min read",
     "date": "7 December 2026",
     "author": "Peter Webb"
   },
@@ -19,7 +28,7 @@
     "title": "A mystery AI just beat human web designers in a blind test. Nobody will say who made it.",
     "slug": "gestalt-mystery-ai-beats-web-designers-benchmark-2026",
     "category": "Technology",
-    "readTime": "13 min read",
+    "readTime": "11 min read",
     "date": "2 December 2026",
     "author": "Sasha Shevelev"
   },
@@ -27,16 +36,8 @@
     "title": "Is it AI, or is it offshoring? I read what Qantas, Bunnings and six others actually announced.",
     "slug": "ai-washing-job-cuts-qantas-bunnings-offshoring-2026",
     "category": "Technology",
-    "readTime": "13 min read",
+    "readTime": "11 min read",
     "date": "1 December 2026",
     "author": "Sasha Shevelev"
-  },
-  {
-    "title": "The NSA patched a PHP bug officials say AI found. Its classified network went down for four days.",
-    "slug": "ai-patch-flood-nsa-microsoft-faa-outages-week-2026",
-    "category": "Technology",
-    "readTime": "13 min read",
-    "date": "30/11/2026",
-    "author": "Peter Webb"
   }
 ]
